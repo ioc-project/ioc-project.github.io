@@ -95,8 +95,13 @@ nav:
       - index.md
       - Motivation: overview/motivation.md
       - Architecture: overview/architecture.md
-  - Cognition Protocols: https://ioc-project.github.io/cognition-protocols/
-  - SCOPE: https://ioc-project.github.io/scope/
+  - Cognition Fabric:
+      - cognition-fabric/index.md
+      - Cognition Protocols: https://ioc-project.github.io/cognition-protocols/
+      - SCOPE: https://ioc-project.github.io/scope/
+  - Cognition Engines:
+      - cognition-engines/index.md
+      - RADAR: https://ioc-project.github.io/radar/
   - MAS-Lab: https://ioc-project.github.io/mas-lab/
   - Getting Started: how-to/index.md
   - Publications: publications/index.md

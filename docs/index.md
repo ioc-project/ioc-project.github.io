@@ -97,7 +97,7 @@ enforcement.
 --8<-- "assets/diagrams/ioc-architecture-simplified.svg"
 </div>
 
-<p class="ioc-reading" id="ioc-avail-note" hidden>Greyed: the Cognition Fabric's API, management and sync planes, the Cognition Engines, and the enforcement and interaction loops &mdash; designed, not yet shipped.</p>
+<p class="ioc-reading" id="ioc-avail-note" hidden>Greyed: the COGs (Cognitive Amplifiers) and the interaction loop &mdash; designed, not yet shipped.</p>
 
 The diagram reads from the bottom. Agents operate on an **A2A / SLIM / MCP**
 substrate, which the [AgentBridge](https://shadi.agntcy.org/agentbridge/) joins as a declared endpoint. **Cognition
@@ -111,11 +111,28 @@ component can be run and measured within it.
 
 ## Components documented here
 
-Three components have their own sections. The **Cognition Fabric** and the
-**Cognition Engines** appear in the architecture above and are described under
-[Architecture](overview/architecture.md); they do not yet have dedicated sections.
-
 <div class="grid cards" markdown>
+
+-   :material-layers: **Cognition Fabric**
+
+    ---
+
+    Holds memory and contracts; recomposes per-agent telemetry into one
+    trajectory and builds the knowledge graph from which Insights are derived.
+    Groups the Cognition Protocols and SCOPE.
+
+    [:octicons-arrow-right-24: Cognition Fabric](cognition-fabric/index.md)
+
+-   :material-engine-outline: **Cognition Engines**
+
+    ---
+
+    The judgment tier above the Cognition Fabric. Two classes of engine —
+    GATs (Guardrail Technologies) for trustworthiness and COGs (Cognitive
+    Amplifiers) for effectiveness — consume insight and act on it across
+    security, cost and compliance.
+
+    [:octicons-arrow-right-24: Cognition Engines](cognition-engines/index.md)
 
 -   :material-protocol: **Cognition Protocols**
 
@@ -163,10 +180,13 @@ the system under MAS-Lab for benchmarking and validation.
 |---|---|
 | Why the project exists | [Motivation](overview/motivation.md) |
 | How the pieces fit together | [Overview → Architecture](overview/architecture.md) |
-| What agents actually exchange | [Cognition Protocols](https://ioc-project.github.io/cognition-protocols/) |
-| How the system sees what happened | [SCOPE](https://ioc-project.github.io/scope/) |
+| **Cognition Fabric** | [Cognition Fabric](cognition-fabric/index.md) |
+| &nbsp;&nbsp;→ Protocols | [Cognition Protocols](https://ioc-project.github.io/cognition-protocols/) |
+| &nbsp;&nbsp;→ Observability | [SCOPE](https://ioc-project.github.io/scope/) |
+| **Cognition Engines** | [Cognition Engines](cognition-engines/index.md) |
+| &nbsp;&nbsp;→ First engine | [RADAR](https://ioc-project.github.io/radar/) |
 | How the claims are measured | [MAS-Lab](https://ioc-project.github.io/mas-lab/) |
-| How to adopt it in an existing MAS | [Getting Started](how-to/index.md) |
+| How to adopt it | [Getting Started](how-to/index.md) |
 
 
 ## Tutorials & Demo
