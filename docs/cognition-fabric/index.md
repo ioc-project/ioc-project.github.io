@@ -6,18 +6,21 @@ title: Cognition Fabric
 
 <p class="eyebrow">The shared memory and sensing layer of the IoC architecture</p>
 
-The Cognition Fabric is the infrastructure layer that sits above the agent
-transport and below the Cognition Engines. It holds the contracts and memory
-that make the system's understanding cumulative: findings written by one engine
-become available to the next, and each session arrives enriched by what is
-already established.
+Cognition Fabric provides the infrastructure for observing and governing
+multi-agent systems. It connects those systems to Cognition Engines so the
+engines can understand what happened, share what they learned, and act on
+what they find.
 
-Its core function is recomposition. Where a single agent's telemetry records
-only what that agent did, the Fabric recomposes the per-agent traces into one
-execution model — a single multi-agent trajectory under one session identity —
-and builds a knowledge graph of agents, tasks and concepts from it. The
-analysis runs on that graph rather than on raw spans, and its output is a set
-of named **Insights** traced back to the events that produced them.
+The **core Cognition Fabric services** manage which engines serve each system
+and define the interfaces those engines use. These interfaces are designed to
+let engines examine past activity, engage directly with a running system, and
+make enforcement decisions for live interactions.
+
+**SCOPE** reconstructs what happened across agents and turns that activity into
+evidence and insights. The **Cognition Store** lets engines publish and retrieve
+findings, so one engine can build on what another has learned. The **Enforcement
+Proxy** applies engine decisions to the live interactions it mediates, and
+Cognition Fabric records those decisions for review.
 
 !!! info "In preparation"
     This section is a placeholder. Full documentation for the Cognition Fabric,

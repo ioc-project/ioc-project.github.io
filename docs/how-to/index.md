@@ -38,10 +38,11 @@ with Run; a team that needs evidence of the benefits first can start with Test.
 
 ## :material-rocket-launch-outline: Run
 
-<p class="eyebrow">Cognition Protocols + SCOPE</p>
+<p class="eyebrow">Cognition Protocols, SCOPE, and Cognition Fabric</p>
 
-Running IoC means two things, and they are independent — either is useful on its own,
-and together they close the loop.
+You can start by adding Cognition Protocols to your agents, instrumenting your
+system for SCOPE, or trying governance and enforcement with the Cognition Fabric
+Quickstart. Cognition Protocols and SCOPE can each be used independently.
 
 **Insert the Cognition Protocols** into your agents, so that when a cognitive
 challenge arises the system has a mechanism to deal with it: ACCORD establishes
@@ -53,10 +54,16 @@ multi-agent trajectory and gives you monitoring and explainability over the syst
 a whole — including the cognitive failures that latency and error-rate monitoring
 structurally cannot see.
 
+**Run Cognition Fabric** with an example multi-agent application that plans trips.
+The quickstart shows how to start CF and SCOPE, register the application, and send
+it a request. In the Management UI, you can inspect the Cognition Engine’s decision
+and see how the Enforcement Proxy applied it.
+
 | Component | What it adds | Start here |
 |---|---|---|
 | **Cognition Protocols** | ACCORD and CONCORD, deployed as skills in the agents or in the AgentBridge | [Cognition Protocols — Installation](https://ioc-project.github.io/cognition-protocols/getting-started/) |
 | **SCOPE** | Instrumentation, trajectory recomposition, detection of cognitive failures, analysis and explainability | [SCOPE — Getting Started](https://ioc-project.github.io/scope/tutorials/) |
+| **Cognition Fabric** | Cognition Engine integration, runtime enforcement, and audit review | [Cognition Fabric — Quickstart](https://ioc-project.github.io/cognition-fabric/getting-started/quickstart/) |
 
 Done together, SCOPE is what tells you a cognitive failure happened and the protocols
 are what act on it.
