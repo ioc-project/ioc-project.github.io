@@ -102,6 +102,8 @@ The **AgentBridge** can serve that role. Already deployed as a declared endpoint
 protocol execution, it sits at the MAS boundary and can equally apply an engine's
 decision to the live interaction.
 
+[:octicons-arrow-right-24: Cognition Fabric](../cognition-fabric/index.md)
+
 ## 3. The engines
 
 <p class="eyebrow">Judgment</p>
@@ -119,10 +121,10 @@ running.
 **Cognition Engines (CEs)** bring higher-level capability:
 
 - **GATs (Guardrail Technologies)** enforce security, cost and compliance
-  constraints — semantic segmentation, CASA continuous agent semantic
-  authorization, detective investigation.
+  constraints — detecting anomalies, authorising actions, and investigating
+  root causes across multi-agent interactions.
 - **COGs (Cognitive Amplifiers)** accelerate collective problem-solving — shared
-  memory curation, cost optimization. *No COG deliverables exist yet.*
+  memory curation, cost optimization.
 
 COGs address the effectiveness of collaboration; GATs address its
 trustworthiness.
@@ -130,6 +132,8 @@ trustworthiness.
 **What they contribute.** An engine that can only report leaves the loop open.
 Binding the Active or Enforcing tier is what lets a finding change what the MAS
 does next, rather than only describing what it already did.
+
+[:octicons-arrow-right-24: Cognition Engines](../cognition-engines/index.md)
 
 ## 4. MAS-Lab, across all three
 
