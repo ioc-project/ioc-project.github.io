@@ -22,35 +22,4 @@ findings, so one engine can build on what another has learned. The **Enforcement
 Proxy** applies engine decisions to the live interactions it mediates, and
 Cognition Fabric records those decisions for review.
 
-!!! info "In preparation"
-    This section is a placeholder. Full documentation for the Cognition Fabric,
-    including the knowledge graph model, the tier API, and the Platform Engines,
-    is being written.
-
 [Full Cognition Fabric documentation](https://ioc-project.github.io/cognition-fabric){ .md-button }
-
-## Components
-
-<div class="grid cards" markdown>
-
--   :material-protocol: **Cognition Protocols**
-
-    ---
-
-    The protocol family that establishes and validates shared cognitive state
-    across agents. **ACCORD** establishes shared intent; **CONCORD** resolves
-    conflict.
-
-    [:octicons-arrow-right-24: Cognition Protocols](https://ioc-project.github.io/cognition-protocols/)
-
--   :material-eye-outline: **SCOPE**
-
-    ---
-
-    Supplies the comprehension layer: ingestion, normalization, the multi-layer
-    knowledge graph, and the analysis engines that convert traces into named
-    cognitive failures.
-
-    [:octicons-arrow-right-24: SCOPE](https://ioc-project.github.io/scope/)
-
-</div>
