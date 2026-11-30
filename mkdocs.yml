@@ -95,9 +95,9 @@ nav:
       - index.md
       - Motivation: overview/motivation.md
       - Architecture: overview/architecture.md
+  - Cognition Protocols: https://ioc-project.github.io/cognition-protocols/
   - Cognition Fabric:
       - cognition-fabric/index.md
-      - Cognition Protocols: https://ioc-project.github.io/cognition-protocols/
       - SCOPE: https://ioc-project.github.io/scope/
   - Cognition Engines:
       - cognition-engines/index.md
