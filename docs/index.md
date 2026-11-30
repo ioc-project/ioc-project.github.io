@@ -184,7 +184,7 @@ the system under MAS-Lab for benchmarking and validation.
 | &nbsp;&nbsp;→ Protocols | [Cognition Protocols](https://ioc-project.github.io/cognition-protocols/) |
 | &nbsp;&nbsp;→ Observability | [SCOPE](https://ioc-project.github.io/scope/) |
 | **Cognition Engines** | [Cognition Engines](cognition-engines/index.md) |
-| &nbsp;&nbsp;→ First engine | [RADAR](https://ioc-project.github.io/radar/) |
+| &nbsp;&nbsp;→ First engine | [RADAR](https://ioc-project.github.io/ce-radar/) |
 | How the claims are measured | [MAS-Lab](https://ioc-project.github.io/mas-lab/) |
 | How to adopt it | [Getting Started](how-to/index.md) |
 

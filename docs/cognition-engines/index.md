@@ -83,6 +83,6 @@ the minimum set of tiers the job requires.
     manipulation of collective reasoning, attributes it to the responsible
     agent, and pinpoints where the influence first became visible.
 
-    [:octicons-arrow-right-24: RADAR](https://ioc-project.github.io/radar/)
+    [:octicons-arrow-right-24: RADAR](https://ioc-project.github.io/ce-radar/)
 
 </div>
