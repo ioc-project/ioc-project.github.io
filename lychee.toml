@@ -22,7 +22,7 @@ exclude = [
     # from a PR build. Sibling sites (/mas-lab/, /scope/, /cognition-protocols/)
     # and the ioc-project repositories are public and are checked.
     'https://ioc-project\.github\.io/?$',
-    'https://ioc-project\.github\.io/(how-to|overview|publications|cognition-engines|cognition-fabric)(/|$)',
+    'https://ioc-project\.github\.io/(how-to|overview|publications|cognition-engines|cognition-fabric|fabric)(/|$)',
 
     # Private and internal repos that CI cannot access (the workflow token
     # gets a 404)

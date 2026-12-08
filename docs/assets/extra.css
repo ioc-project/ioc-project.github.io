@@ -521,3 +521,13 @@
 .ioc-option.muted { opacity: .4; }
 .ioc-option.muted label { cursor: default; }
 
+
+/* Desktop sidebar, Cognition Fabric section only: hide the bold section heading
+   above Overview / Cognition Fabric / SCOPE, since the top tab already names it.
+   Scoped via the section's link to the detailed docs so that other sections
+   (e.g. Cognition Engines) keep their heading. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--lifted > .md-nav__list > .md-nav__item--active:has(a[href^="https://ioc-project.github.io/cognition-fabric/"]) > .md-nav__link {
+    display: none;
+  }
+}
