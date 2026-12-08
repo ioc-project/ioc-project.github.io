@@ -121,7 +121,7 @@ component can be run and measured within it.
     trajectory and builds the knowledge graph from which Insights are derived.
     Groups the Cognition Protocols and SCOPE.
 
-    [:octicons-arrow-right-24: Cognition Fabric](cognition-fabric/index.md)
+    [:octicons-arrow-right-24: Cognition Fabric](fabric/overview.md)
 
 -   :material-engine-outline: **Cognition Engines**
 
@@ -180,7 +180,7 @@ the system under MAS-Lab for benchmarking and validation.
 |---|---|
 | Why the project exists | [Motivation](overview/motivation.md) |
 | How the pieces fit together | [Overview → Architecture](overview/architecture.md) |
-| **Cognition Fabric** | [Cognition Fabric](cognition-fabric/index.md) |
+| **Cognition Fabric** | [Cognition Fabric](fabric/overview.md) |
 | &nbsp;&nbsp;→ Protocols | [Cognition Protocols](https://ioc-project.github.io/cognition-protocols/) |
 | &nbsp;&nbsp;→ Observability | [SCOPE](https://ioc-project.github.io/scope/) |
 | **Cognition Engines** | [Cognition Engines](cognition-engines/index.md) |

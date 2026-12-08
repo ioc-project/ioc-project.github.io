@@ -22,4 +22,26 @@ findings, so one engine can build on what another has learned. The **Enforcement
 Proxy** applies engine decisions to the live interactions it mediates, and
 Cognition Fabric records those decisions for review.
 
-[Full Cognition Fabric documentation](https://ioc-project.github.io/cognition-fabric){ .md-button }
+## Documentation
+
+<div class="grid cards" markdown>
+
+-   :material-layers: **Cognition Fabric**
+
+    ---
+
+    Core services, Cognition Store, Enforcement Proxy, and the quickstart for
+    integrating Cognition Engines.
+
+    [:octicons-arrow-right-24: Cognition Fabric documentation](https://ioc-project.github.io/cognition-fabric/)
+
+-   :material-eye-outline: **SCOPE**
+
+    ---
+
+    Ingestion, trajectory recomposition, the knowledge graph, and the analysis
+    that turns traces into evidence and insights.
+
+    [:octicons-arrow-right-24: SCOPE documentation](https://ioc-project.github.io/scope/)
+
+</div>

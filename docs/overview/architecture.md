@@ -102,7 +102,7 @@ The **AgentBridge** can serve that role. Already deployed as a declared endpoint
 protocol execution, it sits at the MAS boundary and can equally apply an engine's
 decision to the live interaction.
 
-[:octicons-arrow-right-24: Cognition Fabric](../cognition-fabric/index.md)
+[:octicons-arrow-right-24: Cognition Fabric](../fabric/overview.md)
 
 ## 3. The engines
 

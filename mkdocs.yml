@@ -97,7 +97,8 @@ nav:
       - Architecture: overview/architecture.md
   - Cognition Protocols: https://ioc-project.github.io/cognition-protocols/
   - Cognition Fabric:
-      - cognition-fabric/index.md
+      - Overview: fabric/overview.md
+      - Cognition Fabric: https://ioc-project.github.io/cognition-fabric/
       - SCOPE: https://ioc-project.github.io/scope/
   - Cognition Engines:
       - cognition-engines/index.md
