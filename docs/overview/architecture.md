@@ -43,7 +43,7 @@ only a protocol can re-open the question among the agents and close it again.
 
 Logically the Cognition Protocols sit above L8. The protocol ships as skills; the choice is where
 they live, and it is a trade on determinism. The preferred route deploys them in
-the [AgentBridge](https://shadi.agntcy.org/agentbridge/).
+the [AgentBridge](https://agntcy.github.io/agentbridge/).
 
 | Route | Invasiveness | Determinism |
 |---|---|---|

@@ -100,7 +100,7 @@ enforcement.
 <p class="ioc-reading" id="ioc-avail-note" hidden>Greyed: the COGs (Cognitive Amplifiers) and the interaction loop &mdash; designed, not yet shipped.</p>
 
 The diagram reads from the bottom. Agents operate on an **A2A / SLIM / MCP**
-substrate, which the [AgentBridge](https://shadi.agntcy.org/agentbridge/) joins as a declared endpoint. **Cognition
+substrate, which the [AgentBridge](https://agntcy.github.io/agentbridge/) joins as a declared endpoint. **Cognition
 Protocols** operate above it to establish shared intent and reach decisions. The
 **Cognition Fabric** holds memory and contracts, with **SCOPE and the Platform
 Engines** within it converting telemetry into named cognitive failures. **Cognition
