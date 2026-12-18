@@ -22,6 +22,31 @@ findings, so one engine can build on what another has learned. The **Enforcement
 Proxy** applies engine decisions to the live interactions it mediates, and
 Cognition Fabric records those decisions for review.
 
+## Enforcement Proxy
+
+The Enforcement Proxy is the component that turns an engine's decision into
+action on a live multi-agent system. It sits in the path of the interactions
+you configure it to mediate, currently agent-to-agent (A2A) requests and Model
+Context Protocol (MCP) tool calls. For each one it:
+
+1. **Holds** the interaction and sends Cognition Fabric a reference to the
+   activity (not the request body).
+2. **Asks** Cognition Fabric for a decision. Cognition Fabric owns policy,
+   context and Cognition Engine orchestration, so the proxy stays thin.
+3. **Applies** the allow or block decision.
+4. **Records** audit evidence, which Cognition Fabric stores for review.
+
+If Cognition Fabric is unavailable or times out, the proxy blocks the request
+by default. It ships in two flavors that share one mediation core: a
+**Sidecar** built on Envoy, and an **OpenShell** adapter for sandboxed
+applications. A setup CLI, `ioc-proxy-cli`, onboards an existing system from a
+single YAML file.
+
+The proxy only governs traffic that passes through it, so coverage depends on
+how it is deployed. See the
+[Enforcement Proxy documentation](https://ioc-project.github.io/enforcement-proxy/)
+for the flavors, configuration and traffic-coverage limits.
+
 ## Documentation
 
 <div class="grid cards" markdown>
@@ -34,6 +59,15 @@ Cognition Fabric records those decisions for review.
     integrating Cognition Engines.
 
     [:octicons-arrow-right-24: Cognition Fabric documentation](https://ioc-project.github.io/cognition-fabric/)
+
+-   :material-shield-check-outline: **Enforcement Proxy**
+
+    ---
+
+    Applies engine decisions to live agent-to-agent and tool-call
+    interactions, with the Sidecar and OpenShell flavors and the setup CLI.
+
+    [:octicons-arrow-right-24: Enforcement Proxy documentation](https://ioc-project.github.io/enforcement-proxy/)
 
 -   :material-eye-outline: **SCOPE**
 
